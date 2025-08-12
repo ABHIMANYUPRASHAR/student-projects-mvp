@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alice Kumar",
+      "email": "alice@example.com",
+      "year": 4,
+      "course": "CS",
+      "university": "IIT Demo",
+      "skills": [
+        "ML",
+        "Python"
+      ],
+      "bio": "Senior working on ML."
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Leaf Disease Classifier",
+      "description": "CNN to classify leaf disease from images.",
+      "tags": [
+        "ML",
+        "Computer Vision",
+        "Agriculture"
+      ],
+      "ownerId": "u1",
+      "files": [],
+      "status": "completed",
+      "createdAt": ""
+    }
+  ]
+}
