@@ -6,7 +6,7 @@ A platform where students can:
 - Connect with seniors and ask doubts
 - Join ongoing projects
 
-## 🚀 Features (Phase 1)
+## Features (Phase 1)
 - Project upload with title & description
 - Project listing
 - Basic user registration & login (no JWT yet, but structure is ready)
@@ -23,7 +23,7 @@ A platform where students can:
 - Multer (file uploads)
 - JSON file as mock database
 
-## 📦 Installation
+## Installation
 
 ### Backend
 ```bash
@@ -43,7 +43,7 @@ npm run dev
 
 Frontend runs at `http://localhost:5173`.
 
-## 🔮 Future Plans
+## Future Plans
 - JWT authentication
 - Search & filter projects
 - User profiles
